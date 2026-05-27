@@ -1,0 +1,49 @@
+{
+  "Frontend Development": [
+    "HTML5", "CSS3", "JavaScript", "TypeScript", "React", "Vue", "Angular", "Next.js", 
+    "Svelte", "Redux", "Tailwind CSS", "Bootstrap", "Webpack", "Vite", "Sass", "LESS",
+    "jQuery", "Ember.js", "Gatsby", "GraphQL Client", "RxJS", "Web3.js"
+  ],
+  "Backend Development": [
+    "Node.js", "Express.js", "Python", "FastAPI", "Django", "Flask", "Go", "Golang", 
+    "Ruby", "Ruby on Rails", "Java", "Spring Boot", "Kotlin", "C#", ".NET Core", 
+    "PHP", "Laravel", "Rust", "Scala", "C++", "gRPC", "GraphQL API", "Microservices"
+  ],
+  "Cloud & Infrastructure": [
+    "Amazon Web Services", "AWS", "Microsoft Azure", "Google Cloud Platform", "GCP", 
+    "Docker", "Kubernetes", "Terraform", "Serverless", "AWS Lambda", "EC2", "S3", 
+    "ECS", "EKS", "Heroku", "Vercel", "Netlify", "DigitalOcean", "OpenStack", "Cloudflare"
+  ],
+  "DevOps & CI/CD": [
+    "Git", "GitHub", "GitLab CI", "GitHub Actions", "Jenkins", "CircleCI", "Ansible", 
+    "Chef", "Puppet", "Nginx", "Apache", "Linux", "Ubuntu", "Bash Scripting", "Powershell",
+    "Docker Compose", "Prometheus", "Grafana", "ELK Stack", "Logstash", "Kibana", "Sentry"
+  ],
+  "AI, Machine Learning & NLP": [
+    "Machine Learning", "Deep Learning", "Artificial Intelligence", "Natural Language Processing", 
+    "NLP", "PyTorch", "TensorFlow", "Keras", "scikit-learn", "spaCy", "NLTK", "HuggingFace", 
+    "Transformers", "LangChain", "Vector Embeddings", "LlamaIndex", "Retrieval-Augmented Generation", 
+    "RAG", "LLM", "Computer Vision", "OpenCV", "Reinforcement Learning", "Neural Networks"
+  ],
+  "Data Science & Engineering": [
+    "Pandas", "NumPy", "Apache Spark", "Hadoop", "Data Science", "SQL", "NoSQL", 
+    "Data Pipelines", "ETL", "Tableau", "PowerBI", "Matplotlib", "Seaborn", 
+    "Kafka", "RabbitMQ", "Airflow", "Data Warehousing", "Snowflake", "Databricks"
+  ],
+  "Databases & Caching": [
+    "PostgreSQL", "MongoDB", "MySQL", "SQLite", "Redis", "Elasticsearch", "Memcached", 
+    "Cassandra", "DynamoDB", "MariaDB", "Oracle DB", "Neo4j", "Pinecone", "ChromaDB", "Milvus"
+  ],
+  "Mobile Development": [
+    "React Native", "Flutter", "Swift", "SwiftUI", "Objective-C", "Android Studio", 
+    "Kotlin Mobile", "Dart", "Xamarin", "Ionic", "Cordova"
+  ],
+  "Cybersecurity & Networking": [
+    "Cryptography", "OAuth 2.0", "OIDC", "JWT", "HTTPS", "SSL/TLS", "Firewalls", 
+    "Penetration Testing", "Vulnerability Scanning", "IAM", "SAML", "TCP/IP", "DNS"
+  ],
+  "UI/UX & Product Management": [
+    "Figma", "Adobe XD", "Sketch", "Prototyping", "User Experience", "User Interface", 
+    "Agile", "Scrum", "Jira", "Confluence", "Product Strategy", "A/B Testing"
+  ]
+}
